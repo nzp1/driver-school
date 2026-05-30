@@ -1,0 +1,67 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/student/index",
+      "style": {
+        "navigationBarTitleText": "我的预约"
+      }
+    },
+    {
+      "path": "pages/student/book",
+      "style": {
+        "navigationBarTitleText": "预约课程"
+      }
+    },
+    {
+      "path": "pages/student/sessions",
+      "style": {
+        "navigationBarTitleText": "课时信息"
+      }
+    },
+    {
+      "path": "pages/student/recharge",
+      "style": {
+        "navigationBarTitleText": "充值记录"
+      }
+    },
+    {
+      "path": "pages/coach/index",
+      "style": {
+        "navigationBarTitleText": "我的排课"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "驾校陪练",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F5F5F5"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#409EFF",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/student/index",
+        "text": "预约",
+        "iconPath": "static/tab-booking.png",
+        "selectedIconPath": "static/tab-booking-active.png"
+      },
+      {
+        "pagePath": "pages/student/sessions",
+        "text": "课时",
+        "iconPath": "static/tab-session.png",
+        "selectedIconPath": "static/tab-session-active.png"
+      }
+    ]
+  }
+}
